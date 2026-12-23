@@ -1,0 +1,6 @@
+{
+  "name": "V.Mason Artisan-Couverture",
+  "description": "Artisan couvreur et façadier à Brunoy (91) : pose et réparation de toiture, démoussage, peinture, Velux et ravalement de façade dans le Val d'Yerres. Devis gratuit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
